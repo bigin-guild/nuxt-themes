@@ -1,5 +1,6 @@
 {
   "name": "@nuxt-themes/core",
+  "license": "MIT",
   "version": "0.1.0",
   "private": true,
   "description": "Theme model, palette generation and export for Nuxt UI v4 themes",

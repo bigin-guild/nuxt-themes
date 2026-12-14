@@ -1,5 +1,6 @@
 {
   "name": "@nuxt-themes/mcp",
+  "license": "MIT",
   "version": "0.1.0",
   "private": true,
   "description": "MCP server that lets coding agents design, check and apply Nuxt UI v4 themes",

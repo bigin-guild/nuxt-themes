@@ -1,5 +1,6 @@
 {
   "name": "nuxt-themes",
+  "license": "MIT",
   "private": true,
   "type": "module",
   "packageManager": "pnpm@10.23.0",

@@ -129,3 +129,7 @@ What it offers beyond the official tool:
 ### How the preview works
 
 The builder's own UI keeps a fixed look. Each edit goes by `postMessage` to `/preview`, an iframe that injects concrete CSS variables (so custom colors work without a rebuild), loads the fonts from Google Fonts, and writes icons and component overrides into `appConfig.ui`, which Nuxt UI reads reactively. Classes typed in the component editor are written to `playground/theme-safelist.txt`, which `main.css` registers with `@source`, so the dev server generates them on the fly. Saved themes in `themes/` are scanned the same way.
+
+## License
+
+[MIT](LICENSE)
