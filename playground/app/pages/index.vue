@@ -166,15 +166,16 @@ defineShortcuts({
             :key="v.value"
             :icon="v.icon"
             color="neutral"
-            :variant="viewport === v.value ? 'subtle' : 'ghost'"
+            :variant="viewport === v.value ? 'subtle' : 'outline'"
             :aria-label="`${v.value} preview`"
+            :aria-pressed="viewport === v.value"
             @click="viewport = v.value"
           />
         </UFieldGroup>
         <UButton
           :icon="previewMode === 'dark' ? 'i-lucide-moon' : 'i-lucide-sun'"
           color="neutral"
-          variant="ghost"
+          variant="outline"
           size="sm"
           :aria-label="`Preview in ${previewMode === 'dark' ? 'light' : 'dark'} mode`"
           @click="previewMode = previewMode === 'dark' ? 'light' : 'dark'"
