@@ -2,6 +2,15 @@
 
 Custom themes for [Nuxt UI](https://ui.nuxt.com) v4, a visual theme builder with more control than the official [ui.nuxt.com/theme](https://ui.nuxt.com/theme), and an MCP server that lets coding agents design and apply themes on their own.
 
+![Theme builder with the sakura theme: color settings on the left, the component preview on the right](docs/screenshots/builder.png)
+
+| | |
+|---|---|
+| ![Dashboard preview in dark mode with the ocean theme, next to the neutral token editor](docs/screenshots/dashboard-dark.png) | ![Landing page preview with the editorial theme and its Playfair Display headings](docs/screenshots/landing.png) |
+| Dashboard preview, dark mode (`ocean`) | Landing page preview (`editorial`) |
+
+![Tokens page with the mono theme (color scales and neutral tokens) next to the recipe panel](docs/screenshots/tokens.png)
+
 ```
 themes/           Theme library: one JSON file per theme (22 curated themes)
 packages/core/    Theme model, OKLCH palette generation, contrast checks, recipes, export
