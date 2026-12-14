@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "name": "midnight",
+  "colors": {
+    "primary": {
+      "source": {
+        "type": "palette",
+        "name": "indigo"
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "secondary": {
+      "source": {
+        "type": "palette",
+        "name": "sky"
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "tertiary": {
+      "source": {
+        "type": "palette",
+        "name": "fuchsia"
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "info": {
+      "source": {
+        "type": "palette",
+        "name": "blue"
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "success": {
+      "source": {
+        "type": "palette",
+        "name": "green"
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "warning": {
+      "source": {
+        "type": "palette",
+        "name": "yellow"
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "error": {
+      "source": {
+        "type": "palette",
+        "name": "red"
+      },
+      "light": 500,
+      "dark": 400
+    }
+  },
+  "neutral": {
+    "type": "palette",
+    "name": "slate"
+  },
+  "tokens": {
+    "light": {
+      "text-dimmed": 400,
+      "text-muted": 500,
+      "text-toned": 600,
+      "text-default": 700,
+      "text-highlighted": 900,
+      "text-inverted": "white",
+      "bg-default": "white",
+      "bg-muted": 50,
+      "bg-elevated": 100,
+      "bg-accented": 200,
+      "bg-inverted": 900,
+      "border-default": 200,
+      "border-muted": 200,
+      "border-accented": 300,
+      "border-inverted": 900
+    },
+    "dark": {
+      "text-dimmed": 500,
+      "text-muted": 400,
+      "text-toned": 300,
+      "text-default": 200,
+      "text-highlighted": "white",
+      "text-inverted": 900,
+      "bg-default": 950,
+      "bg-muted": 900,
+      "bg-elevated": 900,
+      "bg-accented": 800,
+      "bg-inverted": "white",
+      "border-default": 800,
+      "border-muted": 800,
+      "border-accented": 700,
+      "border-inverted": "white"
+    }
+  },
+  "radius": 0.5,
+  "container": 80,
+  "headerHeight": 4,
+  "fonts": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono",
+    "heading": ""
+  },
+  "icons": {
+    "set": "lucide",
+    "overrides": {}
+  },
+  "defaults": {
+    "color": "primary",
+    "size": "md"
+  },
+  "charts": [
+    {
+      "color": "primary",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "blue",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "violet",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "amber",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "rose",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "cyan",
+      "light": 500,
+      "dark": 400
+    }
+  ],
+  "components": {
+    "popover": {
+      "slots": {
+        "content": "bg-default/75 backdrop-blur-xl rounded-xl"
+      }
+    },
+    "dropdownMenu": {
+      "slots": {
+        "content": "bg-default/75 backdrop-blur-xl rounded-xl"
+      }
+    },
+    "contextMenu": {
+      "slots": {
+        "content": "bg-default/75 backdrop-blur-xl rounded-xl"
+      }
+    },
+    "selectMenu": {
+      "slots": {
+        "content": "bg-default/75 backdrop-blur-xl"
+      }
+    },
+    "inputMenu": {
+      "slots": {
+        "content": "bg-default/75 backdrop-blur-xl"
+      }
+    },
+    "tooltip": {
+      "slots": {
+        "content": "bg-default/80 backdrop-blur-xl"
+      }
+    },
+    "modal": {
+      "slots": {
+        "overlay": "bg-elevated/40 backdrop-blur-sm",
+        "content": "bg-default/85 backdrop-blur-xl sm:rounded-2xl"
+      }
+    },
+    "card": {
+      "slots": {
+        "root": "rounded-2xl"
+      }
+    }
+  },
+  "description": "Indigo on a deep, nearly black slate in dark mode; Inter."
+}

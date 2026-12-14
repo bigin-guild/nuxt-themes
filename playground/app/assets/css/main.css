@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+/* Classes used by saved themes and by the component editor's live draft. */
+@source "../../../../themes";
+@source "../../../theme-safelist.txt";
+
+@theme {
+  --font-sans: 'Public Sans', system-ui, sans-serif;
+}

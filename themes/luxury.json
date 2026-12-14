@@ -1,0 +1,269 @@
+{
+  "version": 1,
+  "name": "luxury",
+  "colors": {
+    "primary": {
+      "source": {
+        "type": "custom",
+        "name": "gold",
+        "hex": "#b08a3e",
+        "anchor": 500,
+        "shades": {
+          "50": "oklch(97.5% 0.013 82.363)",
+          "100": "oklch(95% 0.025 82.363)",
+          "200": "oklch(90% 0.044 82.363)",
+          "300": "oklch(83.5% 0.069 82.363)",
+          "400": "oklch(74% 0.092 82.363)",
+          "500": "oklch(65.5% 0.104 82.363)",
+          "600": "oklch(56% 0.102 82.363)",
+          "700": "oklch(48% 0.09 82.363)",
+          "800": "oklch(40.5% 0.075 82.363)",
+          "900": "oklch(34% 0.061 82.363)",
+          "950": "oklch(24% 0.044 82.363)"
+        }
+      },
+      "light": 600,
+      "dark": 400
+    },
+    "secondary": {
+      "source": {
+        "type": "palette",
+        "name": "stone"
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "tertiary": {
+      "source": {
+        "type": "custom",
+        "name": "bordeaux",
+        "hex": "#6b2d3c",
+        "anchor": 800,
+        "shades": {
+          "50": "oklch(97.5% 0.013 7.078)",
+          "100": "oklch(94.4% 0.029 7.078)",
+          "200": "oklch(88.8% 0.052 7.078)",
+          "300": "oklch(81.7% 0.082 7.078)",
+          "400": "oklch(71.6% 0.11 7.078)",
+          "500": "oklch(62.5% 0.125 7.078)",
+          "600": "oklch(53.5% 0.122 7.078)",
+          "700": "oklch(45.9% 0.107 7.078)",
+          "800": "oklch(38.8% 0.09 7.078)",
+          "900": "oklch(33.1% 0.072 7.078)",
+          "950": "oklch(24% 0.052 7.078)"
+        }
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "info": {
+      "source": {
+        "type": "palette",
+        "name": "blue"
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "success": {
+      "source": {
+        "type": "palette",
+        "name": "green"
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "warning": {
+      "source": {
+        "type": "palette",
+        "name": "yellow"
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "error": {
+      "source": {
+        "type": "palette",
+        "name": "red"
+      },
+      "light": 500,
+      "dark": 400
+    }
+  },
+  "neutral": {
+    "type": "palette",
+    "name": "taupe"
+  },
+  "tokens": {
+    "light": {
+      "text-dimmed": 400,
+      "text-muted": 500,
+      "text-toned": 600,
+      "text-default": 700,
+      "text-highlighted": 900,
+      "text-inverted": "white",
+      "bg-default": "white",
+      "bg-muted": 50,
+      "bg-elevated": 100,
+      "bg-accented": 200,
+      "bg-inverted": 900,
+      "border-default": 200,
+      "border-muted": 200,
+      "border-accented": 300,
+      "border-inverted": 900
+    },
+    "dark": {
+      "text-dimmed": 500,
+      "text-muted": 400,
+      "text-toned": 300,
+      "text-default": 200,
+      "text-highlighted": "white",
+      "text-inverted": 900,
+      "bg-default": 900,
+      "bg-muted": 800,
+      "bg-elevated": 800,
+      "bg-accented": 700,
+      "bg-inverted": "white",
+      "border-default": 800,
+      "border-muted": 700,
+      "border-accented": 700,
+      "border-inverted": "white"
+    }
+  },
+  "radius": 0,
+  "container": 80,
+  "headerHeight": 4,
+  "fonts": {
+    "sans": "Work Sans",
+    "mono": "",
+    "heading": "Instrument Serif"
+  },
+  "icons": {
+    "set": "lucide",
+    "overrides": {}
+  },
+  "defaults": {
+    "color": "primary",
+    "size": "md"
+  },
+  "charts": [
+    {
+      "color": "primary",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "blue",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "violet",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "amber",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "rose",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "cyan",
+      "light": 500,
+      "dark": 400
+    }
+  ],
+  "components": {
+    "button": {
+      "slots": {
+        "base": "uppercase tracking-wide rounded-none"
+      },
+      "defaultVariants": {
+        "variant": "outline"
+      }
+    },
+    "badge": {
+      "slots": {
+        "base": "uppercase tracking-wide rounded-none"
+      },
+      "defaultVariants": {
+        "variant": "outline"
+      }
+    },
+    "tabs": {
+      "slots": {
+        "label": "uppercase tracking-wide text-xs"
+      }
+    },
+    "input": {
+      "slots": {
+        "base": "rounded-none"
+      }
+    },
+    "textarea": {
+      "slots": {
+        "base": "rounded-none"
+      }
+    },
+    "select": {
+      "slots": {
+        "base": "rounded-none"
+      }
+    },
+    "selectMenu": {
+      "slots": {
+        "base": "rounded-none"
+      }
+    },
+    "inputMenu": {
+      "slots": {
+        "base": "rounded-none"
+      }
+    },
+    "inputNumber": {
+      "slots": {
+        "base": "rounded-none"
+      }
+    },
+    "inputTags": {
+      "slots": {
+        "base": "rounded-none"
+      }
+    },
+    "card": {
+      "slots": {
+        "root": "rounded-none"
+      }
+    },
+    "modal": {
+      "slots": {
+        "content": "rounded-none"
+      }
+    },
+    "slideover": {
+      "slots": {
+        "content": "rounded-none"
+      }
+    },
+    "popover": {
+      "slots": {
+        "content": "rounded-none"
+      }
+    },
+    "dropdownMenu": {
+      "slots": {
+        "content": "rounded-none"
+      }
+    },
+    "alert": {
+      "defaultVariants": {
+        "variant": "outline"
+      }
+    }
+  },
+  "description": "Antique gold on taupe, serif headings, uppercase square controls."
+}

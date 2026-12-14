@@ -1,0 +1,7 @@
+packages:
+  - playground
+  - packages/*
+onlyBuiltDependencies:
+  - '@parcel/watcher'
+  - esbuild
+  - vue-demi

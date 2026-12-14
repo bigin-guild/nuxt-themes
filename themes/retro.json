@@ -1,0 +1,223 @@
+{
+  "version": 1,
+  "name": "retro",
+  "colors": {
+    "primary": {
+      "source": {
+        "type": "custom",
+        "name": "tangerine",
+        "hex": "#f26b38",
+        "anchor": 400,
+        "shades": {
+          "50": "oklch(97.5% 0.013 40.01)",
+          "100": "oklch(93.6% 0.033 40.01)",
+          "200": "oklch(87.3% 0.071 40.01)",
+          "300": "oklch(79.4% 0.123 40.01)",
+          "400": "oklch(68.6% 0.179 40.01)",
+          "500": "oklch(60.1% 0.189 40.01)",
+          "600": "oklch(51.7% 0.162 40.01)",
+          "700": "oklch(44.8% 0.14 40.01)",
+          "800": "oklch(38.4% 0.12 40.01)",
+          "900": "oklch(32.9% 0.103 40.01)",
+          "950": "oklch(24% 0.075 40.01)"
+        }
+      },
+      "light": 600,
+      "dark": 400
+    },
+    "secondary": {
+      "source": {
+        "type": "custom",
+        "name": "navy",
+        "hex": "#1d4e89",
+        "anchor": 800,
+        "shades": {
+          "50": "oklch(97.5% 0.012 255.107)",
+          "100": "oklch(94.9% 0.025 255.107)",
+          "200": "oklch(89.7% 0.051 255.107)",
+          "300": "oklch(83.1% 0.086 255.107)",
+          "400": "oklch(73.4% 0.136 255.107)",
+          "500": "oklch(64.8% 0.154 255.107)",
+          "600": "oklch(56.1% 0.151 255.107)",
+          "700": "oklch(49% 0.133 255.107)",
+          "800": "oklch(42.3% 0.111 255.107)",
+          "900": "oklch(34.9% 0.09 255.107)",
+          "950": "oklch(24% 0.065 255.107)"
+        }
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "tertiary": {
+      "source": {
+        "type": "custom",
+        "name": "mustard",
+        "hex": "#f2b134",
+        "anchor": 300,
+        "shades": {
+          "50": "oklch(97.5% 0.022 78.889)",
+          "100": "oklch(93.9% 0.055 78.889)",
+          "200": "oklch(87.8% 0.096 78.889)",
+          "300": "oklch(80.2% 0.151 78.889)",
+          "400": "oklch(70.4% 0.146 78.889)",
+          "500": "oklch(61.7% 0.128 78.889)",
+          "600": "oklch(52.9% 0.11 78.889)",
+          "700": "oklch(45.7% 0.095 78.889)",
+          "800": "oklch(39% 0.081 78.889)",
+          "900": "oklch(33.2% 0.069 78.889)",
+          "950": "oklch(24% 0.05 78.889)"
+        }
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "info": {
+      "source": {
+        "type": "palette",
+        "name": "blue"
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "success": {
+      "source": {
+        "type": "palette",
+        "name": "green"
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "warning": {
+      "source": {
+        "type": "palette",
+        "name": "yellow"
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "error": {
+      "source": {
+        "type": "palette",
+        "name": "red"
+      },
+      "light": 500,
+      "dark": 400
+    }
+  },
+  "neutral": {
+    "type": "palette",
+    "name": "stone"
+  },
+  "tokens": {
+    "light": {
+      "text-dimmed": 400,
+      "text-muted": 500,
+      "text-toned": 600,
+      "text-default": 700,
+      "text-highlighted": 900,
+      "text-inverted": "white",
+      "bg-default": "white",
+      "bg-muted": 50,
+      "bg-elevated": 100,
+      "bg-accented": 200,
+      "bg-inverted": 900,
+      "border-default": 200,
+      "border-muted": 200,
+      "border-accented": 300,
+      "border-inverted": 900
+    },
+    "dark": {
+      "text-dimmed": 500,
+      "text-muted": 400,
+      "text-toned": 300,
+      "text-default": 200,
+      "text-highlighted": "white",
+      "text-inverted": 900,
+      "bg-default": 900,
+      "bg-muted": 800,
+      "bg-elevated": 800,
+      "bg-accented": 700,
+      "bg-inverted": "white",
+      "border-default": 800,
+      "border-muted": 700,
+      "border-accented": 700,
+      "border-inverted": "white"
+    }
+  },
+  "radius": 0.25,
+  "container": 80,
+  "headerHeight": 4,
+  "fonts": {
+    "sans": "Space Grotesk",
+    "mono": "Space Mono",
+    "heading": ""
+  },
+  "icons": {
+    "set": "lucide",
+    "overrides": {}
+  },
+  "defaults": {
+    "color": "primary",
+    "size": "md"
+  },
+  "charts": [
+    {
+      "color": "primary",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "blue",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "violet",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "amber",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "rose",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "cyan",
+      "light": 500,
+      "dark": 400
+    }
+  ],
+  "components": {
+    "button": {
+      "slots": {
+        "base": "shadow-[3px_3px_0_0_var(--ui-border-inverted)] active:translate-x-px active:translate-y-px active:shadow-[1px_1px_0_0_var(--ui-border-inverted)] font-semibold shadow-xs"
+      }
+    },
+    "card": {
+      "slots": {
+        "root": "ring-2 ring-inverted shadow-[5px_5px_0_0_var(--ui-border-inverted)]"
+      }
+    },
+    "modal": {
+      "slots": {
+        "content": "ring-2 ring-inverted shadow-[6px_6px_0_0_var(--ui-border-inverted)]"
+      }
+    },
+    "popover": {
+      "slots": {
+        "content": "ring-2 ring-inverted shadow-[6px_6px_0_0_var(--ui-border-inverted)]"
+      }
+    },
+    "dropdownMenu": {
+      "slots": {
+        "content": "ring-2 ring-inverted shadow-[6px_6px_0_0_var(--ui-border-inverted)]"
+      }
+    }
+  },
+  "description": "Seventies orange and navy with hard shadows and Space Grotesk."
+}

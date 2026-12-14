@@ -1,0 +1,225 @@
+{
+  "version": 1,
+  "name": "mono",
+  "colors": {
+    "primary": {
+      "source": {
+        "type": "palette",
+        "name": "neutral"
+      },
+      "light": 900,
+      "dark": 100
+    },
+    "secondary": {
+      "source": {
+        "type": "palette",
+        "name": "zinc"
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "tertiary": {
+      "source": {
+        "type": "palette",
+        "name": "stone"
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "info": {
+      "source": {
+        "type": "palette",
+        "name": "blue"
+      },
+      "light": 600,
+      "dark": 400
+    },
+    "success": {
+      "source": {
+        "type": "palette",
+        "name": "green"
+      },
+      "light": 700,
+      "dark": 400
+    },
+    "warning": {
+      "source": {
+        "type": "palette",
+        "name": "yellow"
+      },
+      "light": 700,
+      "dark": 400
+    },
+    "error": {
+      "source": {
+        "type": "palette",
+        "name": "red"
+      },
+      "light": 600,
+      "dark": 400
+    }
+  },
+  "neutral": {
+    "type": "palette",
+    "name": "neutral"
+  },
+  "tokens": {
+    "light": {
+      "text-dimmed": 500,
+      "text-muted": 600,
+      "text-toned": 700,
+      "text-default": 800,
+      "text-highlighted": 900,
+      "text-inverted": "white",
+      "bg-default": "white",
+      "bg-muted": 50,
+      "bg-elevated": 100,
+      "bg-accented": 200,
+      "bg-inverted": 900,
+      "border-default": 200,
+      "border-muted": 200,
+      "border-accented": 300,
+      "border-inverted": 900
+    },
+    "dark": {
+      "text-dimmed": 400,
+      "text-muted": 300,
+      "text-toned": 200,
+      "text-default": 100,
+      "text-highlighted": "white",
+      "text-inverted": 900,
+      "bg-default": 900,
+      "bg-muted": 800,
+      "bg-elevated": 800,
+      "bg-accented": 700,
+      "bg-inverted": "white",
+      "border-default": 800,
+      "border-muted": 700,
+      "border-accented": 700,
+      "border-inverted": "white"
+    }
+  },
+  "radius": 0.5,
+  "container": 80,
+  "headerHeight": 4,
+  "fonts": {
+    "sans": "Google Sans Flex",
+    "mono": "Google Sans Code",
+    "heading": ""
+  },
+  "icons": {
+    "set": "fluent",
+    "overrides": {}
+  },
+  "defaults": {
+    "color": "primary",
+    "size": "md"
+  },
+  "charts": [
+    {
+      "color": "emerald",
+      "light": 600,
+      "dark": 400
+    },
+    {
+      "color": "blue",
+      "light": 600,
+      "dark": 400
+    },
+    {
+      "color": "violet",
+      "light": 600,
+      "dark": 400
+    },
+    {
+      "color": "amber",
+      "light": 700,
+      "dark": 400
+    },
+    {
+      "color": "rose",
+      "light": 600,
+      "dark": 400
+    },
+    {
+      "color": "cyan",
+      "light": 700,
+      "dark": 400
+    }
+  ],
+  "components": {
+    "modal": {
+      "slots": {
+        "content": "shadow-none"
+      }
+    },
+    "slideover": {
+      "slots": {
+        "content": "shadow-none"
+      }
+    },
+    "popover": {
+      "slots": {
+        "content": "shadow-none"
+      }
+    },
+    "dropdownMenu": {
+      "slots": {
+        "content": "shadow-none"
+      }
+    },
+    "contextMenu": {
+      "slots": {
+        "content": "shadow-none"
+      }
+    },
+    "tooltip": {
+      "slots": {
+        "content": "shadow-none bg-inverted text-inverted ring-0",
+        "kbds": "opacity-80"
+      }
+    },
+    "toast": {
+      "slots": {
+        "root": "shadow-none"
+      }
+    },
+    "button": {
+      "slots": {
+        "base": "shadow-none"
+      }
+    },
+    "badge": {
+      "defaultVariants": {
+        "size": "sm"
+      }
+    },
+    "kbd": {
+      "slots": {
+        "base": "font-mono"
+      }
+    },
+    "table": {
+      "slots": {
+        "th": "whitespace-nowrap",
+        "tr": "data-[selectable=true]:cursor-pointer"
+      }
+    },
+    "card": {
+      "defaultVariants": {
+        "variant": "outline"
+      }
+    },
+    "navigationMenu": {
+      "slots": {
+        "link": "data-active:before:bg-accented"
+      }
+    },
+    "chart": {
+      "slots": {
+        "tooltip": "bg-default text-default ring ring-default"
+      }
+    }
+  },
+  "description": "Black-and-white minimalism for dense admin UIs: Google Sans Flex + Code, Fluent icons, flat surfaces, emerald-first charts."
+}

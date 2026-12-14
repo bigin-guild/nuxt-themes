@@ -1,0 +1,24 @@
+{
+  "name": "playground",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "typecheck": "nuxt typecheck"
+  },
+  "dependencies": {
+    "@nuxt-themes/core": "workspace:*",
+    "@nuxt/ui": "^4.13.2",
+    "@vueuse/core": "^15.1.0",
+    "nuxt": "^4.7.1",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^5.9.3",
+    "vue-tsc": "^3.4.1"
+  }
+}

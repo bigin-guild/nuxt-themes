@@ -1,0 +1,225 @@
+{
+  "version": 1,
+  "name": "editorial",
+  "colors": {
+    "primary": {
+      "source": {
+        "type": "custom",
+        "name": "rust",
+        "hex": "#b4441c",
+        "anchor": 600,
+        "shades": {
+          "50": "oklch(97.5% 0.013 38.511)",
+          "100": "oklch(94.4% 0.029 38.511)",
+          "200": "oklch(88.8% 0.061 38.511)",
+          "300": "oklch(81.7% 0.104 38.511)",
+          "400": "oklch(71.7% 0.139 38.511)",
+          "500": "oklch(62.6% 0.158 38.511)",
+          "600": "oklch(53.5% 0.154 38.511)",
+          "700": "oklch(46.1% 0.136 38.511)",
+          "800": "oklch(39.2% 0.113 38.511)",
+          "900": "oklch(33.4% 0.091 38.511)",
+          "950": "oklch(24% 0.066 38.511)"
+        }
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "secondary": {
+      "source": {
+        "type": "palette",
+        "name": "stone"
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "tertiary": {
+      "source": {
+        "type": "palette",
+        "name": "amber"
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "info": {
+      "source": {
+        "type": "palette",
+        "name": "blue"
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "success": {
+      "source": {
+        "type": "palette",
+        "name": "green"
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "warning": {
+      "source": {
+        "type": "palette",
+        "name": "yellow"
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "error": {
+      "source": {
+        "type": "palette",
+        "name": "red"
+      },
+      "light": 500,
+      "dark": 400
+    }
+  },
+  "neutral": {
+    "type": "palette",
+    "name": "stone"
+  },
+  "tokens": {
+    "light": {
+      "text-dimmed": 400,
+      "text-muted": 500,
+      "text-toned": 600,
+      "text-default": 700,
+      "text-highlighted": 900,
+      "text-inverted": "white",
+      "bg-default": "white",
+      "bg-muted": 50,
+      "bg-elevated": 100,
+      "bg-accented": 200,
+      "bg-inverted": 900,
+      "border-default": 200,
+      "border-muted": 200,
+      "border-accented": 300,
+      "border-inverted": 900
+    },
+    "dark": {
+      "text-dimmed": 500,
+      "text-muted": 400,
+      "text-toned": 300,
+      "text-default": 200,
+      "text-highlighted": "white",
+      "text-inverted": 900,
+      "bg-default": 900,
+      "bg-muted": 800,
+      "bg-elevated": 800,
+      "bg-accented": 700,
+      "bg-inverted": "white",
+      "border-default": 800,
+      "border-muted": 700,
+      "border-accented": 700,
+      "border-inverted": "white"
+    }
+  },
+  "radius": 0.125,
+  "container": 80,
+  "headerHeight": 4,
+  "fonts": {
+    "sans": "Source Sans 3",
+    "mono": "",
+    "heading": "Playfair Display"
+  },
+  "icons": {
+    "set": "lucide",
+    "overrides": {}
+  },
+  "defaults": {
+    "color": "primary",
+    "size": "md"
+  },
+  "charts": [
+    {
+      "color": "primary",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "blue",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "violet",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "amber",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "rose",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "cyan",
+      "light": 500,
+      "dark": 400
+    }
+  ],
+  "components": {
+    "modal": {
+      "slots": {
+        "title": "text-lg font-bold tracking-tight",
+        "content": "shadow-none"
+      }
+    },
+    "slideover": {
+      "slots": {
+        "title": "text-lg font-bold tracking-tight",
+        "content": "shadow-none"
+      }
+    },
+    "alert": {
+      "slots": {
+        "title": "font-semibold"
+      }
+    },
+    "pageCard": {
+      "slots": {
+        "title": "text-lg tracking-tight"
+      }
+    },
+    "tabs": {
+      "defaultVariants": {
+        "variant": "link"
+      }
+    },
+    "popover": {
+      "slots": {
+        "content": "shadow-none"
+      }
+    },
+    "dropdownMenu": {
+      "slots": {
+        "content": "shadow-none"
+      }
+    },
+    "contextMenu": {
+      "slots": {
+        "content": "shadow-none"
+      }
+    },
+    "tooltip": {
+      "slots": {
+        "content": "shadow-none"
+      }
+    },
+    "toast": {
+      "slots": {
+        "root": "shadow-none"
+      }
+    },
+    "button": {
+      "slots": {
+        "base": "shadow-none"
+      }
+    }
+  },
+  "description": "Magazine feel: rust accent, Playfair headings, underline tabs."
+}

@@ -1,0 +1,32 @@
+{
+  "name": "@nuxt-themes/mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MCP server that lets coding agents design, check and apply Nuxt UI v4 themes",
+  "type": "module",
+  "bin": {
+    "nuxt-themes-mcp": "./dist/index.mjs"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "typecheck": "tsc --noEmit",
+    "inspect": "npx @modelcontextprotocol/inspector node dist/index.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "culori": "^4.0.2",
+    "tailwindcss": "^4.3.5",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@nuxt-themes/core": "workspace:*",
+    "@types/culori": "^4.0.1",
+    "@types/node": "^26.6.12",
+    "tsdown": "^0.23.10",
+    "typescript": "~5.9.3"
+  }
+}

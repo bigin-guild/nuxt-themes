@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nuxt-themes": {
+      "command": "node",
+      "args": ["packages/mcp/dist/index.mjs"]
+    }
+  }
+}

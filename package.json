@@ -1,0 +1,21 @@
+{
+  "name": "nuxt-themes",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.23.0",
+  "scripts": {
+    "dev": "pnpm --filter playground dev",
+    "build": "pnpm --filter @nuxt-themes/mcp build && pnpm --filter playground build",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p packages/core && pnpm --filter playground typecheck && pnpm --filter @nuxt-themes/mcp typecheck",
+    "themes:seed": "tsx scripts/seed-themes.ts",
+    "mcp:build": "pnpm --filter @nuxt-themes/mcp build",
+    "mcp:inspect": "pnpm --filter @nuxt-themes/mcp inspect",
+    "postinstall": "pnpm mcp:build",
+    "test": "tsx --test packages/core/src/*.test.ts"
+  },
+  "devDependencies": {
+    "@nuxt-themes/core": "workspace:*",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.15"
+  }
+}

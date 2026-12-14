@@ -1,0 +1,242 @@
+{
+  "version": 1,
+  "name": "mint",
+  "colors": {
+    "primary": {
+      "source": {
+        "type": "custom",
+        "name": "mint",
+        "hex": "#14b8a6",
+        "anchor": 400,
+        "shades": {
+          "50": "oklch(97.5% 0.017 182.503)",
+          "100": "oklch(94.1% 0.034 182.503)",
+          "200": "oklch(88.2% 0.059 182.503)",
+          "300": "oklch(80.8% 0.092 182.503)",
+          "400": "oklch(70.4% 0.123 182.503)",
+          "500": "oklch(61.6% 0.11 182.503)",
+          "600": "oklch(52.9% 0.094 182.503)",
+          "700": "oklch(45.7% 0.082 182.503)",
+          "800": "oklch(39% 0.07 182.503)",
+          "900": "oklch(33.2% 0.059 182.503)",
+          "950": "oklch(24% 0.043 182.503)"
+        }
+      },
+      "light": 600,
+      "dark": 400
+    },
+    "secondary": {
+      "source": {
+        "type": "palette",
+        "name": "sky"
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "tertiary": {
+      "source": {
+        "type": "palette",
+        "name": "lime"
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "info": {
+      "source": {
+        "type": "palette",
+        "name": "blue"
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "success": {
+      "source": {
+        "type": "palette",
+        "name": "green"
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "warning": {
+      "source": {
+        "type": "palette",
+        "name": "yellow"
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "error": {
+      "source": {
+        "type": "palette",
+        "name": "red"
+      },
+      "light": 500,
+      "dark": 400
+    }
+  },
+  "neutral": {
+    "type": "palette",
+    "name": "gray"
+  },
+  "tokens": {
+    "light": {
+      "text-dimmed": 400,
+      "text-muted": 500,
+      "text-toned": 600,
+      "text-default": 700,
+      "text-highlighted": 900,
+      "text-inverted": "white",
+      "bg-default": "white",
+      "bg-muted": 50,
+      "bg-elevated": 100,
+      "bg-accented": 200,
+      "bg-inverted": 900,
+      "border-default": 200,
+      "border-muted": 200,
+      "border-accented": 300,
+      "border-inverted": 900
+    },
+    "dark": {
+      "text-dimmed": 500,
+      "text-muted": 400,
+      "text-toned": 300,
+      "text-default": 200,
+      "text-highlighted": "white",
+      "text-inverted": 900,
+      "bg-default": 900,
+      "bg-muted": 800,
+      "bg-elevated": 800,
+      "bg-accented": 700,
+      "bg-inverted": "white",
+      "border-default": 800,
+      "border-muted": 700,
+      "border-accented": 700,
+      "border-inverted": "white"
+    }
+  },
+  "radius": 0.5,
+  "container": 80,
+  "headerHeight": 4,
+  "fonts": {
+    "sans": "Plus Jakarta Sans",
+    "mono": "",
+    "heading": ""
+  },
+  "icons": {
+    "set": "lucide",
+    "overrides": {}
+  },
+  "defaults": {
+    "color": "primary",
+    "size": "md"
+  },
+  "charts": [
+    {
+      "color": "primary",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "blue",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "violet",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "amber",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "rose",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "cyan",
+      "light": 500,
+      "dark": 400
+    }
+  ],
+  "components": {
+    "button": {
+      "defaultVariants": {
+        "size": "lg",
+        "variant": "soft"
+      }
+    },
+    "input": {
+      "defaultVariants": {
+        "size": "lg"
+      }
+    },
+    "textarea": {
+      "defaultVariants": {
+        "size": "lg"
+      }
+    },
+    "select": {
+      "defaultVariants": {
+        "size": "lg"
+      }
+    },
+    "selectMenu": {
+      "defaultVariants": {
+        "size": "lg"
+      }
+    },
+    "inputMenu": {
+      "defaultVariants": {
+        "size": "lg"
+      }
+    },
+    "inputNumber": {
+      "defaultVariants": {
+        "size": "lg"
+      }
+    },
+    "inputTags": {
+      "defaultVariants": {
+        "size": "lg"
+      }
+    },
+    "badge": {
+      "defaultVariants": {
+        "size": "lg",
+        "variant": "soft"
+      }
+    },
+    "checkbox": {
+      "defaultVariants": {
+        "size": "lg"
+      }
+    },
+    "radioGroup": {
+      "defaultVariants": {
+        "size": "lg"
+      }
+    },
+    "switch": {
+      "defaultVariants": {
+        "size": "lg"
+      }
+    },
+    "tabs": {
+      "defaultVariants": {
+        "size": "lg"
+      }
+    },
+    "card": {
+      "slots": {
+        "header": "p-5 sm:px-8",
+        "body": "p-5 sm:p-8",
+        "footer": "p-5 sm:px-8"
+      }
+    }
+  },
+  "description": "Fresh mint and sky on gray, airy spacing."
+}

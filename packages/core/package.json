@@ -1,0 +1,17 @@
+{
+  "name": "@nuxt-themes/core",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Theme model, palette generation and export for Nuxt UI v4 themes",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "culori": "^4.0.2",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@types/culori": "^4.0.1"
+  }
+}

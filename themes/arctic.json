@@ -1,0 +1,272 @@
+{
+  "version": 1,
+  "name": "arctic",
+  "colors": {
+    "primary": {
+      "source": {
+        "type": "custom",
+        "name": "frost",
+        "hex": "#5e81ac",
+        "anchor": 500,
+        "shades": {
+          "50": "oklch(97.5% 0.009 254.028)",
+          "100": "oklch(93.8% 0.019 254.028)",
+          "200": "oklch(87.6% 0.032 254.028)",
+          "300": "oklch(79.9% 0.051 254.028)",
+          "400": "oklch(69.1% 0.068 254.028)",
+          "500": "oklch(59.4% 0.077 254.028)",
+          "600": "oklch(51.1% 0.076 254.028)",
+          "700": "oklch(44.4% 0.066 254.028)",
+          "800": "oklch(38.1% 0.056 254.028)",
+          "900": "oklch(32.8% 0.045 254.028)",
+          "950": "oklch(24% 0.032 254.028)"
+        }
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "secondary": {
+      "source": {
+        "type": "custom",
+        "name": "glacier",
+        "hex": "#88c0d0",
+        "anchor": 300,
+        "shades": {
+          "50": "oklch(97.5% 0.011 217.469)",
+          "100": "oklch(93% 0.023 217.469)",
+          "200": "oklch(86% 0.04 217.469)",
+          "300": "oklch(77.5% 0.062 217.469)",
+          "400": "oklch(68.1% 0.083 217.469)",
+          "500": "oklch(59.8% 0.094 217.469)",
+          "600": "oklch(51.4% 0.092 217.469)",
+          "700": "oklch(44.6% 0.08 217.469)",
+          "800": "oklch(38.2% 0.068 217.469)",
+          "900": "oklch(32.9% 0.055 217.469)",
+          "950": "oklch(24% 0.04 217.469)"
+        }
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "tertiary": {
+      "source": {
+        "type": "custom",
+        "name": "aurora",
+        "hex": "#b48ead",
+        "anchor": 400,
+        "shades": {
+          "50": "oklch(97.5% 0.009 332.665)",
+          "100": "oklch(93.8% 0.017 332.665)",
+          "200": "oklch(87.6% 0.03 332.665)",
+          "300": "oklch(79.9% 0.047 332.665)",
+          "400": "oklch(69.2% 0.062 332.665)",
+          "500": "oklch(60.7% 0.071 332.665)",
+          "600": "oklch(52.1% 0.07 332.665)",
+          "700": "oklch(45.1% 0.061 332.665)",
+          "800": "oklch(38.6% 0.051 332.665)",
+          "900": "oklch(33% 0.041 332.665)",
+          "950": "oklch(24% 0.03 332.665)"
+        }
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "info": {
+      "source": {
+        "type": "custom",
+        "name": "fjord",
+        "hex": "#81a1c1",
+        "anchor": 400,
+        "shades": {
+          "50": "oklch(97.5% 0.008 248.687)",
+          "100": "oklch(93.9% 0.016 248.687)",
+          "200": "oklch(87.8% 0.028 248.687)",
+          "300": "oklch(80.2% 0.044 248.687)",
+          "400": "oklch(69.7% 0.059 248.687)",
+          "500": "oklch(61% 0.067 248.687)",
+          "600": "oklch(52.4% 0.066 248.687)",
+          "700": "oklch(45.3% 0.058 248.687)",
+          "800": "oklch(38.7% 0.048 248.687)",
+          "900": "oklch(33.1% 0.039 248.687)",
+          "950": "oklch(24% 0.028 248.687)"
+        }
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "success": {
+      "source": {
+        "type": "custom",
+        "name": "tundra",
+        "hex": "#a3be8c",
+        "anchor": 400,
+        "shades": {
+          "50": "oklch(97.5% 0.01 131.063)",
+          "100": "oklch(95.7% 0.02 131.063)",
+          "200": "oklch(91.4% 0.036 131.063)",
+          "300": "oklch(85.6% 0.056 131.063)",
+          "400": "oklch(76.8% 0.075 131.063)",
+          "500": "oklch(67% 0.085 131.063)",
+          "600": "oklch(57.2% 0.083 131.063)",
+          "700": "oklch(48.9% 0.073 131.063)",
+          "800": "oklch(41.1% 0.061 131.063)",
+          "900": "oklch(34.3% 0.049 131.063)",
+          "950": "oklch(24% 0.036 131.063)"
+        }
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "warning": {
+      "source": {
+        "type": "custom",
+        "name": "sunlight",
+        "hex": "#ebcb8b",
+        "anchor": 300,
+        "shades": {
+          "50": "oklch(97.5% 0.016 84.093)",
+          "100": "oklch(95.7% 0.032 84.093)",
+          "200": "oklch(91.3% 0.057 84.093)",
+          "300": "oklch(85.5% 0.089 84.093)",
+          "400": "oklch(75% 0.119 84.093)",
+          "500": "oklch(65.5% 0.134 84.093)",
+          "600": "oklch(56% 0.115 84.093)",
+          "700": "oklch(48% 0.098 84.093)",
+          "800": "oklch(40.5% 0.083 84.093)",
+          "900": "oklch(34% 0.07 84.093)",
+          "950": "oklch(24% 0.049 84.093)"
+        }
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "error": {
+      "source": {
+        "type": "custom",
+        "name": "berry",
+        "hex": "#bf616a",
+        "anchor": 500,
+        "shades": {
+          "50": "oklch(97.5% 0.012 15.342)",
+          "100": "oklch(94% 0.029 15.342)",
+          "200": "oklch(88% 0.051 15.342)",
+          "300": "oklch(80.6% 0.08 15.342)",
+          "400": "oklch(70.1% 0.106 15.342)",
+          "500": "oklch(60.6% 0.121 15.342)",
+          "600": "oklch(52.1% 0.118 15.342)",
+          "700": "oklch(45.1% 0.104 15.342)",
+          "800": "oklch(38.5% 0.087 15.342)",
+          "900": "oklch(33% 0.07 15.342)",
+          "950": "oklch(24% 0.051 15.342)"
+        }
+      },
+      "light": 500,
+      "dark": 400
+    }
+  },
+  "neutral": {
+    "type": "custom",
+    "name": "polar",
+    "hex": "#4c566a",
+    "anchor": 700,
+    "shades": {
+      "50": "oklch(97.5% 0.005 264.131)",
+      "100": "oklch(94.3% 0.01 264.131)",
+      "200": "oklch(88.6% 0.017 264.131)",
+      "300": "oklch(81.5% 0.027 264.131)",
+      "400": "oklch(71.3% 0.036 264.131)",
+      "500": "oklch(62.1% 0.041 264.131)",
+      "600": "oklch(52.9% 0.04 264.131)",
+      "700": "oklch(45.2% 0.035 264.131)",
+      "800": "oklch(38.7% 0.029 264.131)",
+      "900": "oklch(33.1% 0.024 264.131)",
+      "950": "oklch(24% 0.017 264.131)"
+    }
+  },
+  "tokens": {
+    "light": {
+      "text-dimmed": 400,
+      "text-muted": 600,
+      "text-toned": 700,
+      "text-default": 700,
+      "text-highlighted": 900,
+      "text-inverted": "white",
+      "bg-default": "white",
+      "bg-muted": 50,
+      "bg-elevated": 100,
+      "bg-accented": 200,
+      "bg-inverted": 900,
+      "border-default": 200,
+      "border-muted": 200,
+      "border-accented": 300,
+      "border-inverted": 900
+    },
+    "dark": {
+      "text-dimmed": 500,
+      "text-muted": 400,
+      "text-toned": 300,
+      "text-default": 200,
+      "text-highlighted": "white",
+      "text-inverted": 900,
+      "bg-default": 900,
+      "bg-muted": 800,
+      "bg-elevated": 800,
+      "bg-accented": 700,
+      "bg-inverted": "white",
+      "border-default": 800,
+      "border-muted": 700,
+      "border-accented": 700,
+      "border-inverted": "white"
+    }
+  },
+  "radius": 0.375,
+  "container": 80,
+  "headerHeight": 4,
+  "fonts": {
+    "sans": "Manrope",
+    "mono": "IBM Plex Mono",
+    "heading": ""
+  },
+  "icons": {
+    "set": "lucide",
+    "overrides": {}
+  },
+  "defaults": {
+    "color": "primary",
+    "size": "md"
+  },
+  "charts": [
+    {
+      "color": "primary",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "blue",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "violet",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "amber",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "rose",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "cyan",
+      "light": 500,
+      "dark": 400
+    }
+  ],
+  "components": {},
+  "description": "Muted polar blues and frost, from hand-picked hex colors."
+}

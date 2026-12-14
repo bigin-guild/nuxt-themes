@@ -1,0 +1,249 @@
+{
+  "version": 1,
+  "name": "terminal",
+  "colors": {
+    "primary": {
+      "source": {
+        "type": "palette",
+        "name": "lime"
+      },
+      "light": 600,
+      "dark": 400
+    },
+    "secondary": {
+      "source": {
+        "type": "palette",
+        "name": "emerald"
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "tertiary": {
+      "source": {
+        "type": "palette",
+        "name": "cyan"
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "info": {
+      "source": {
+        "type": "palette",
+        "name": "blue"
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "success": {
+      "source": {
+        "type": "palette",
+        "name": "green"
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "warning": {
+      "source": {
+        "type": "palette",
+        "name": "yellow"
+      },
+      "light": 500,
+      "dark": 400
+    },
+    "error": {
+      "source": {
+        "type": "palette",
+        "name": "red"
+      },
+      "light": 500,
+      "dark": 400
+    }
+  },
+  "neutral": {
+    "type": "palette",
+    "name": "zinc"
+  },
+  "tokens": {
+    "light": {
+      "text-dimmed": 400,
+      "text-muted": 500,
+      "text-toned": 600,
+      "text-default": 700,
+      "text-highlighted": 900,
+      "text-inverted": "white",
+      "bg-default": "white",
+      "bg-muted": 50,
+      "bg-elevated": 100,
+      "bg-accented": 200,
+      "bg-inverted": 900,
+      "border-default": 200,
+      "border-muted": 200,
+      "border-accented": 300,
+      "border-inverted": 900
+    },
+    "dark": {
+      "text-dimmed": 500,
+      "text-muted": 400,
+      "text-toned": 300,
+      "text-default": 200,
+      "text-highlighted": "white",
+      "text-inverted": 900,
+      "bg-default": 950,
+      "bg-muted": 900,
+      "bg-elevated": 900,
+      "bg-accented": 700,
+      "bg-inverted": "white",
+      "border-default": 800,
+      "border-muted": 700,
+      "border-accented": 700,
+      "border-inverted": "white"
+    }
+  },
+  "radius": 0,
+  "container": 80,
+  "headerHeight": 4,
+  "fonts": {
+    "sans": "JetBrains Mono",
+    "mono": "JetBrains Mono",
+    "heading": ""
+  },
+  "icons": {
+    "set": "lucide",
+    "overrides": {}
+  },
+  "defaults": {
+    "color": "primary",
+    "size": "md"
+  },
+  "charts": [
+    {
+      "color": "primary",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "blue",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "violet",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "amber",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "rose",
+      "light": 500,
+      "dark": 400
+    },
+    {
+      "color": "cyan",
+      "light": 500,
+      "dark": 400
+    }
+  ],
+  "components": {
+    "button": {
+      "slots": {
+        "base": "rounded-none shadow-none"
+      }
+    },
+    "badge": {
+      "slots": {
+        "base": "rounded-none font-mono"
+      }
+    },
+    "input": {
+      "slots": {
+        "base": "rounded-none"
+      }
+    },
+    "textarea": {
+      "slots": {
+        "base": "rounded-none"
+      }
+    },
+    "select": {
+      "slots": {
+        "base": "rounded-none"
+      }
+    },
+    "selectMenu": {
+      "slots": {
+        "base": "rounded-none"
+      }
+    },
+    "inputMenu": {
+      "slots": {
+        "base": "rounded-none"
+      }
+    },
+    "inputNumber": {
+      "slots": {
+        "base": "rounded-none"
+      }
+    },
+    "inputTags": {
+      "slots": {
+        "base": "rounded-none"
+      }
+    },
+    "card": {
+      "slots": {
+        "root": "rounded-none"
+      }
+    },
+    "modal": {
+      "slots": {
+        "content": "rounded-none shadow-none"
+      }
+    },
+    "slideover": {
+      "slots": {
+        "content": "rounded-none shadow-none"
+      }
+    },
+    "popover": {
+      "slots": {
+        "content": "rounded-none shadow-none"
+      }
+    },
+    "dropdownMenu": {
+      "slots": {
+        "content": "rounded-none shadow-none"
+      }
+    },
+    "kbd": {
+      "slots": {
+        "base": "font-mono"
+      }
+    },
+    "table": {
+      "slots": {
+        "th": "font-mono text-xs uppercase tracking-wide py-2 px-3",
+        "td": "py-2 px-3"
+      }
+    },
+    "contextMenu": {
+      "slots": {
+        "content": "shadow-none"
+      }
+    },
+    "tooltip": {
+      "slots": {
+        "content": "shadow-none"
+      }
+    },
+    "toast": {
+      "slots": {
+        "root": "shadow-none"
+      }
+    }
+  },
+  "description": "Hacker green on zinc, monospace everything, square corners."
+}
